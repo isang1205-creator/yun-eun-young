@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Gowun Dodum', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  h1, h2, h3, .font-serif-kr {
+    font-family: 'Gowun Batang', 'Noto Sans KR', serif;
+  }
+}
+
+@keyframes floatOrb {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-8px) scale(1.04);
+  }
+}
+
+@keyframes gentleGlow {
+  0%, 100% {
+    opacity: 0.85;
+    filter: drop-shadow(0 0 12px rgba(251, 191, 36, 0.4));
+  }
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 0 22px rgba(251, 191, 36, 0.7));
+  }
+}
+
+.animate-float-orb {
+  animation: floatOrb 4s ease-in-out infinite;
+}
+
+.animate-float-orb-delayed {
+  animation: floatOrb 5s ease-in-out infinite 1.5s;
+}
+
+.animate-float-orb-slow {
+  animation: floatOrb 6s ease-in-out infinite 0.7s;
+}
+

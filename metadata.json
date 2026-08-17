@@ -1,0 +1,6 @@
+{
+  "name": "칭찬 저금통",
+  "description": "지치고 힘들 때 따뜻한 위로와 칭찬을 꺼내보고 기록할 수 있는 따뜻한 칭찬 저금통 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
